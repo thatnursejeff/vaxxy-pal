@@ -6,34 +6,24 @@
   <title>Vaxxy-Pal - Nova Scotia Publicly Funded Immunization Guide</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts for Wispy Paint Brush Title -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet">
-  <style>
-    .wispy-title {
-      font-family: 'Caveat Brush', cursive;
-      letter-spacing: 0.03em;
-    }
-  </style>
 </head>
-<body class="bg-neutral-50 text-neutral-900 font-sans min-h-screen">
+<body class="bg-neutral-50 text-neutral-900 font-sans min-h-screen flex flex-col">
 
   <!-- Header Banner (Black & White Theme) -->
   <header class="bg-neutral-950 text-white shadow-md border-b border-neutral-800">
     <div class="max-w-7xl mx-auto px-4 py-6 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-      <div>
-        <h1 class="text-3xl md:text-4xl font-bold tracking-wide wispy-title">Vaxxy-Pal</h1>
-        <p class="text-neutral-300 text-sm mt-1">An Interactive Repository for Publicly Funded Immunization & Eligibility in Nova Scotia</p>
+      <div class="flex items-center gap-4">
+        <img src="vaxxy-pal.PNG" alt="Vaxxy-Pal logo" class="h-12 md:h-14 w-auto object-contain">
+        <p class="text-neutral-300 text-sm">An Interactive Repository for Publicly Funded Immunization & Eligibility in Nova Scotia</p>
       </div>
-      <div class="bg-neutral-900 text-neutral-200 text-xs px-3 py-1.5 rounded-md border border-neutral-700">
+      <div class="bg-neutral-900 text-neutral-200 text-xs px-3 py-1.5 rounded-md border border-neutral-700 shrink-0">
         Source: Nova Scotia DHW / Canadian Immunization Guide
       </div>
     </div>
   </header>
 
   <!-- Main Container -->
-  <main class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+  <main class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8 flex-1 w-full">
     <!-- Directory Filter Controls -->
     <section class="mb-6 flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4">
       <!-- Search Input -->
@@ -62,6 +52,13 @@
       <!-- Generated via JavaScript -->
     </section>
   </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-neutral-200 bg-white py-5 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-neutral-600">
+      © 2026 <a href="https://thatnursejeff.github.io/leastresistancelabs/" target="_blank" rel="noopener noreferrer" class="underline hover:text-neutral-950 font-medium">Least Resistance Labs</a>. All rights reserved.
+    </div>
+  </footer>
 
   <script>
     // Vaccine Database from Nova Scotia Publicly Funded Immunization Documents
